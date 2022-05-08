@@ -29,4 +29,4 @@ Feel free to add any additional comments or content to this page and I hope y’
 
 # Other Dependencies Used
 
-1. **App2Dmg** —— A ```npm``` module that converts a ```.app``` executable to a ```.dmg``` archive
+1. **App2Dmg** —— An ```npm``` module that converts a ```.app``` executable to a ```.dmg``` archive
