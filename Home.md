@@ -10,5 +10,5 @@ I hope you enjoy the app and don’t forget to hit that follow button if you lik
 
 Regards,
 
-John Seong
+*John Seong*
 
