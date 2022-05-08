@@ -1,0 +1,1 @@
+Developed and Designed by **John Seong**. Served under the **BSD-2-Clause License**.
