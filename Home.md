@@ -1,8 +1,8 @@
-Thank you for downloading Rosetta Enforcer.
+# Thank you for downloading Rosetta Enforcer.
 
 This application is served under the simplified BSD license —— meaning that you can be a contributor to this open-source software whenever you can!
 
-[What is “open source”?](https://en.wikipedia.org/wiki/Open_source)
+### [What is “open source”?](https://en.wikipedia.org/wiki/Open_source)
 
 To quickly introduce myself, my name is John, and I am a grade 11 student here in Ontario, Canada, mainly developing web-based apps that make our everyday lives more enriching, by simplifying and automating many of the repetitive processes we go through in our lives.
 
