@@ -8,7 +8,7 @@ To quickly introduce myself, my name is **John**, and I am a **high school stude
 
 I hope you enjoy the app and don’t forget to hit that follow button if you liked my project; please don’t hesitate to reach out to me for any **bug reports**, and I wish you all the best!
 
-*Regards,
+*Regards,*
 
-John Seong*
+*John Seong*
 
