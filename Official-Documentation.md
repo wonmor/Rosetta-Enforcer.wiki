@@ -26,6 +26,8 @@ Feel free to add any additional comments or content to this page and I hope y’
 
 - ```Installers``` — A folder that possesses the precompiled DMG file for installation, as well as different scripts that are used to generate that DMG file such as ```Rosetta_Enforcer.json``` that contains the metadata of where the icon and the background files are located, and specifies the positions of the shortcuts that appear in the installer window.
 
+- ```Icons``` — Contains all the icon files in different resolutions.
+
 ***
 
 ### Branch 2 — ```website```
