@@ -42,7 +42,7 @@ Feel free to add any additional comments or content to this page and I hope y’
 
 - ```static/images``` — A folder that contains all the image files used in the website.
 
-- ```static/index.md``` The default markdown file that opens when you deploy the website.
+- ```static/index.md``` — The default markdown file that opens when you deploy the website.
 
 
 ***
