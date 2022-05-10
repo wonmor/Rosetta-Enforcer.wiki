@@ -30,7 +30,7 @@ Feel free to add any additional comments or content to this page and I hope y’
 
 ### Branch 2 — ```website```
 
-- ```.eleventy.js``` — This is a configuration file for EleventyJS static website generator.
+- ```.eleventy.js``` — This is a configuration file for Eleventy static website generator.
 
 - ```tailwind.config.js``` — A configuration for Tailwind CSS framework.
 
