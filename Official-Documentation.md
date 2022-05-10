@@ -18,13 +18,17 @@ Feel free to add any additional comments or content to this page and I hope y’
 
 # Folder-File Structure
 
-### Main Branch
+### ```main``` Branch
 
 - ```Sources/Rosetta Enforcer/Models.swift``` —— Contains the business logic that dictates the behaviour of the architecture detection and conversion process; mainly the terminal execution commands, including the famous ```lipo```
 
 - ```Sources/Rosetta Enforcer/Views``` —— This folder contains scripts that form the GUI interface of this program; primarily focusing on the seamless interaction between the user and the back-end side of this application.
 
 - ```Installers``` —— A folder that possesses the precompiled DMG file for installation, as well as different scripts that are used to generate that DMG file such as ```Rosetta_Enforcer.json``` that contains the metadata of where the icon and the background files are located, and specifies the positions of the shortcuts that appear in the installer window.
+
+***
+
+### ```website``` Branch
 
 
 ***
