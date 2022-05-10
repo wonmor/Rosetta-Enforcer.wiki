@@ -1,6 +1,6 @@
 # Introduction
 
-**Rosetta Enforcer** is an **open-source project** that is grounded in community and by community.
+**Rosetta Enforcer** is an **open-source project** that is grounded in **community** and by **community**.
 
 This application massively simplifies the process of Universal Binary to Single Architecture command, using macOS’s default command set called ```lipo```.
 
