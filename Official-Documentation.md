@@ -49,6 +49,13 @@ Feel free to add any additional comments or content to this page and I hope y’
 
 ***
 
+# Popular Error Codes
+
+- ```Fatal Error: .EXEC File Not Found``` — It means that the app selected is a **Catalyst** app; meaning the developer converted an iOS app directly into a macOS app, which does not support the architecture stripping feature at the moment. Update TBD.
+
+
+***
+
 # Other Dependencies Used
 
 1. **App2Dmg** — An ```npm``` module that converts a ```.app``` executable to a ```.dmg``` archive
